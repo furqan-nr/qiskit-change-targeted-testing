@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qdiscover"
+version = "0.1.0.dev0"
+description = "Discovering Qiskit compiler regressions that developer tests miss: seeds, generation, oracles, triage"
+requires-python = ">=3.10"
+# Qiskit under test is installed separately per base version, so it is not pinned here.
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "qiskit"]
+
+[tool.setuptools.packages.find]
+include = ["qdiscover*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

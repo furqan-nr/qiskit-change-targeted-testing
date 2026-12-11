@@ -1,0 +1,8 @@
+{
+ "fault": "16781",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/synthesis/src/multi_controlled/mcx.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

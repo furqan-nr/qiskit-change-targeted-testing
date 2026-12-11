@@ -1,0 +1,8 @@
+{
+ "fault": "17161",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/quantum_info/operators/symplectic/sparse_pauli_op.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

@@ -1,0 +1,15 @@
+{
+ "fault": "17500",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/primitives/backend_sampler_v2.py",
+  "qiskit/primitives/containers/__init__.py",
+  "qiskit/primitives/containers/bindings_array.py",
+  "qiskit/primitives/containers/data_bin.py",
+  "qiskit/primitives/containers/object_array.py",
+  "qiskit/primitives/containers/observables_array.py",
+  "qiskit/primitives/containers/shape.py",
+  "qiskit/primitives/utils.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

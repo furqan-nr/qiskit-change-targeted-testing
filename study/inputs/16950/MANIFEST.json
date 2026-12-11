@@ -1,0 +1,9 @@
+{
+ "fault": "16950",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/circuit/src/operations.rs",
+  "crates/transpiler/src/passes/litinski_transformation.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

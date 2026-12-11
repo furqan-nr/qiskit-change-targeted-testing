@@ -1,0 +1,12 @@
+{
+ "fault": "17435",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/circuit/src/lib.rs",
+  "crates/qasm2/src/build.rs",
+  "crates/qasm2/src/bytecode/mod.rs",
+  "crates/qasm2/src/ext.rs",
+  "crates/qasm2/src/parse.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

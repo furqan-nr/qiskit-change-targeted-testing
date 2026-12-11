@@ -1,0 +1,8 @@
+{
+ "fault": "17662",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/transpiler/src/passes/vf2/vf2_layout.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

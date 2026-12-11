@@ -1,0 +1,8 @@
+{
+ "fault": "16718",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/synthesis/discrete_basis/solovay_kitaev.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

@@ -1,0 +1,8 @@
+{
+ "fault": "16883",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/circuit/src/parameter/symbol_expr.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

@@ -1,0 +1,9 @@
+{
+ "fault": "16639",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/visualization/circuit/_utils.py",
+  "qiskit/visualization/circuit/text.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

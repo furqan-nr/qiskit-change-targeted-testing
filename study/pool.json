@@ -1,0 +1,435 @@
+{
+ "pool": [
+  {
+   "commit": "857deadc35dc3fa91785ecd313a5decacb08febd",
+   "date": "2026-12-02",
+   "pr": "17651",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "2093e288056dac29ef3f3caa0e8585b48f8b95cf",
+   "date": "2026-11-19",
+   "pr": "17500",
+   "fix": true,
+   "py_src": 8,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "5dbd724f95b3d908dc641fd832fd3e6411f1e1bb",
+   "date": "2026-11-18",
+   "pr": "17472",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 3
+  },
+  {
+   "commit": "27c3412ee62e51e21d0ace801d8ff22d8da7e16b",
+   "date": "2026-11-15",
+   "pr": "17498",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "d9d11f4add098eaf750598257bbff6e2b310ba28",
+   "date": "2026-11-10",
+   "pr": "17430",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "bed5bc301d82a649362f3c7359be84bbc40a0db8",
+   "date": "2026-11-05",
+   "pr": "17434",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "0fdeb1e6c5a3681aa10dd6cd84a54d9941bfc5fd",
+   "date": "2026-11-04",
+   "pr": "16997",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "78b57722edec2693acdb939539ca612d9ab3d6b7",
+   "date": "2026-11-03",
+   "pr": "17349",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "42004e8739e35e660cdeb9c6ca11a23fcaabcef9",
+   "date": "2026-10-28",
+   "pr": "17359",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 2
+  },
+  {
+   "commit": "46e61a1c3a2b3998d5db9279d7b3c4e9e77b8d03",
+   "date": "2026-10-28",
+   "pr": "17318",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "e2fb48b068548b738377edf8fb53931d184df91d",
+   "date": "2026-10-16",
+   "pr": "17161",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "442f6dbd23ab3be17064208278c0fd271c2de3ea",
+   "date": "2026-10-07",
+   "pr": "17098",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "f8b5a306fe53507f37c84286ebdaa1ac6e91616c",
+   "date": "2026-10-06",
+   "pr": "17099",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "20b07363590f9df20fb2b3179ddaf1b8c1ef0362",
+   "date": "2026-10-02",
+   "pr": "17123",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "87899fce700f298d85b22c506e27690210524be7",
+   "date": "2026-10-02",
+   "pr": "16827",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "df08035888d9d29679ec71f950063d835899d6d7",
+   "date": "2026-09-21",
+   "pr": "16183",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "5f16fdb715b51462d943f67354a8a8d1b62c5372",
+   "date": "2026-09-07",
+   "pr": "16234",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "3f5f34377c95949ebe1de23cb618b521ab657278",
+   "date": "2026-09-07",
+   "pr": "16538",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "a31be59248813ebe45a796e255fd8c8a4fe6041e",
+   "date": "2026-09-06",
+   "pr": "10151",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "7e36091634262079010b16e47b6f0e3999bf5e65",
+   "date": "2026-09-03",
+   "pr": "16892",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "32304aea1e9954af95f016a1b7743bd5dec8236c",
+   "date": "2026-08-14",
+   "pr": "16718",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "d94420ad3e41ddb8bff94cc5f4d41ec74cecbc82",
+   "date": "2026-07-29",
+   "pr": "16431",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "35da74cf04fa1852dc7b0c2220d3af312a2bc657",
+   "date": "2026-07-24",
+   "pr": "16639",
+   "fix": true,
+   "py_src": 2,
+   "rust": 0,
+   "tests": 4
+  },
+  {
+   "commit": "5647a61094ae99c07aaee0f4358b4a19f5a42fd8",
+   "date": "2026-07-07",
+   "pr": "16459",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "705667a1380dc7d069b6df84d9b613eb6de8ca0d",
+   "date": "2026-07-07",
+   "pr": "16530",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  },
+  {
+   "commit": "df30795200ddcb700474230c2f2d558abe5b2e58",
+   "date": "2026-07-02",
+   "pr": "16492",
+   "fix": true,
+   "py_src": 1,
+   "rust": 0,
+   "tests": 1
+  }
+ ],
+ "excluded": {
+  "17297": "pilot",
+  "17269": "pilot",
+  "17152": "revert does not apply on base",
+  "17117": "pilot",
+  "16988": "pilot",
+  "16920": "pilot",
+  "17274": "analyst saw its commit title on 10 December while tracing the CUGate defect",
+  "17683": "built installation byte-identical to clean (fix is in the C API)",
+  "16729": "discussed in the analyst's thesis"
+ },
+ "rust_pool": [
+  {
+   "commit": "ac0a62af0e46e4acbb367f49add38c1179353bf3",
+   "date": "2026-12-10",
+   "pr": "17613",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "fc70206592e15221ce31d732d22e425c8df740d6faabd6fe1f449918b0b64e2f"
+  },
+  {
+   "commit": "652de1ad0f5b9fa05ebb2f84d94f5cd05547f692",
+   "date": "2026-12-01",
+   "pr": "17662",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "086bf0ed4cc2e3a6bfcb7bdc771257af0fb2df3917bd31d9432ba92b12e495a3"
+  },
+  {
+   "commit": "87bd0615278ba46614151416b312fbfb28f59335",
+   "date": "2026-12-01",
+   "pr": "17645",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "ca097783f62110ce33adac760a9d889f6cc479253ac3a1a6865ad00d4b12a8ea"
+  },
+  {
+   "commit": "422cba506e64aee1b59d0f71e1a8bdfaa8b01bf0",
+   "date": "2026-11-23",
+   "pr": "17592",
+   "fix": true,
+   "py_src": 0,
+   "rust": 2,
+   "tests": 1,
+   "wheel_sha256": "7d221cd0bbca7c5a6366e7a15e345734b67f4d4ddfec3ef28600fc7b4b569bc4"
+  },
+  {
+   "commit": "b8f9c761ae7bd2ab34c0baeb16ccb4ca95deb0ec",
+   "date": "2026-11-23",
+   "pr": "17524",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "a9104f2108f857858d6a998c49afb7b5c8e3a94a273bebb42ba22363a0e2a2db"
+  },
+  {
+   "commit": "14d2014c1f022fb248b9a6e88d637d8c915d4b67",
+   "date": "2026-11-22",
+   "pr": "17435",
+   "fix": true,
+   "py_src": 0,
+   "rust": 5,
+   "tests": 1,
+   "wheel_sha256": "2f842142fd6e0b74ebb0ba2a60dd72bd2b71838374780c75a1d8bd4cb2acd6c5"
+  },
+  {
+   "commit": "35db0860f2c81cc1acfa34b0f24aaf9cf8a40424",
+   "date": "2026-11-10",
+   "pr": "17432",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "38753522e71719c36f7bb881cd69c3e87b824c64278e4df5c179f64558c3eae9"
+  },
+  {
+   "commit": "2d904815bc7fbba30f4162b79becece0817df674",
+   "date": "2026-10-13",
+   "pr": "17046",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "d2b5f8f649aa63881a4a17306d8b03feca465fd1075b9531a0ab883d182a66ce"
+  },
+  {
+   "commit": "73ef434bb460286c61e475d0f4b669cc0eaa370b",
+   "date": "2026-10-12",
+   "pr": "17165",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "1d2a03021cf5b0ff11575869692c99d246821f6c4704c538ae816adc7b6c62fd"
+  },
+  {
+   "commit": "8d4d380cd1dc50cc1b6b2e5cb8d31390d037d133",
+   "date": "2026-09-28",
+   "pr": "16944",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "d87e58e92fbd6bf7b66e104f23f16d7c8a81bb17002e6d660ec105f0ff376a2c"
+  },
+  {
+   "commit": "6d7432d0379545cf7884b295d5154a7d6a968f29",
+   "date": "2026-09-08",
+   "pr": "16950",
+   "fix": true,
+   "py_src": 0,
+   "rust": 2,
+   "tests": 1,
+   "wheel_sha256": "ef404b1e257334d005e80a37fdc2b04c4a288be123f6e3b027630b34da03b577"
+  },
+  {
+   "commit": "66f6f9ca4d5f60f45da37c7980247e38df067f6c",
+   "date": "2026-09-08",
+   "pr": "16896",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "d6e0908cefd3f9caef78bc253b2eb0e0f5b257998aa80af4038219491beee61c"
+  },
+  {
+   "commit": "5f0a8617ef5816c4e39fab98b4e7d28e85e941fd",
+   "date": "2026-09-07",
+   "pr": "16834",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 2,
+   "wheel_sha256": "436297b61f71949b04e44873e579b395b52cc83d0d65f6ed17ced83322a85160"
+  },
+  {
+   "commit": "b7b4701cfe8dabb90760faf45ccc9f850458687f",
+   "date": "2026-09-07",
+   "pr": "16884",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "07370db7fc0646ceaf559317846a71da73a9066af3c54e5f15be992e7ed02383"
+  },
+  {
+   "commit": "095d4bd26cee0bfc0bd362deb8b272c111c63ee2",
+   "date": "2026-09-03",
+   "pr": "16883",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "94eb70f00a93e4da1881f3273d1e7f44732823ccb5bc37ef17763f5d2b05afe9"
+  },
+  {
+   "commit": "23f9e8f7aee57465cd757a16312f735531c1fce4",
+   "date": "2026-08-17",
+   "pr": "16781",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "1c33b918bdae561fa8ae7df05303d62e2356eb4cb610475a7d44ea8b4eade877"
+  },
+  {
+   "commit": "f671c03bb973b106d726b2039f4e610bb94c05dd",
+   "date": "2026-08-11",
+   "pr": "15542",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "604bd01e8e918c3ec8a3c3f085f5004a1cc93dfeddc104da12d25130e1ef1f80"
+  },
+  {
+   "commit": "0b02e7ddd9f2534087ac930bf9a4c4cfc3a7fdcc",
+   "date": "2026-07-24",
+   "pr": "16656",
+   "fix": true,
+   "py_src": 0,
+   "rust": 1,
+   "tests": 1,
+   "wheel_sha256": "ecef8b21905c651323727dbc9d0c046de0917abe66d8ddeac425a0af7cc7c4dd"
+  }
+ ],
+ "base": {
+  "commit": "6e778a1a2d8bbfad28070e65204c8079620ecf54",
+  "null_wheel_sha256": "ecbf0c7c53a7a99d85a9b07f5f5035559e22cbbfa6acd05d4dab401b22432dd4"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "fault": "16183",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/qasm3/exporter.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

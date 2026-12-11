@@ -1,0 +1,8 @@
+{
+ "fault": "17359",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/transpiler/passes/synthesis/synthesize_rz_rotations.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

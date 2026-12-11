@@ -1,0 +1,9 @@
+{
+ "fault": "17592",
+ "base": "6e778a1a2",
+ "files": [
+  "crates/circuit/src/parameter/parameter_expression.rs",
+  "crates/transpiler/src/passes/convert_to_pauli_rotations.rs"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}

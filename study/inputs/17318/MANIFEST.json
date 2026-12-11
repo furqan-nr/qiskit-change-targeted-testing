@@ -1,0 +1,8 @@
+{
+ "fault": "17318",
+ "base": "6e778a1a2",
+ "files": [
+  "qiskit/transpiler/preset_passmanagers/builtin_plugins.py"
+ ],
+ "content": "source files changed by the fix, at the fix's parent commit"
+}
